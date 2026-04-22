@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Georgia:ital,wght@0,400;0,700;1,400;1,700&family=Helvetica+Neue:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --color-warm-bg: #FAF7F2;
+  --color-saffron: #F27D26;
+  --color-saffron-light: #F27D26;
+  --color-ink: #3D2B1F;
+  --color-muted: rgba(61, 43, 31, 0.6);
+}
+
+body {
+  background-color: var(--color-warm-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif);
+}
+
+.shadow-custom {
+  box-shadow: 20px 20px 60px rgba(0,0,0,0.05);
+}
